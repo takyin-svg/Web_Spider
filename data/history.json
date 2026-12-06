@@ -1003,7 +1003,6 @@
     "8180404"
   ],
   "news_seen_links": [
-    "https://www.zhitongcaijing.com/content/detail/1531713.html",
     "https://www.zhitongcaijing.com/content/detail/1531712.html",
     "https://www.zhitongcaijing.com/content/detail/1531709.html",
     "https://www.zhitongcaijing.com/content/detail/1531708.html",
@@ -2002,7 +2001,8 @@
     "https://www.zhitongcaijing.com/content/detail/1533723.html",
     "https://www.zhitongcaijing.com/content/detail/1533722.html",
     "https://www.zhitongcaijing.com/content/detail/1533720.html",
-    "https://www.zhitongcaijing.com/content/detail/1533847.html"
+    "https://www.zhitongcaijing.com/content/detail/1533847.html",
+    "https://www.zhitongcaijing.com/content/detail/1533874.html"
   ],
   "analyzed_records": [
     {
@@ -8007,7 +8007,7 @@
     }
   ],
   "source_cutoffs": {
-    "智通焦點": 1796437674,
-    "智通7x24": 1796437674
+    "智通焦點": 1796524097,
+    "智通7x24": 1796524097
   }
 }
