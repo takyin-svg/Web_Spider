@@ -1,28 +1,6 @@
 {
   "last_run_timestamp": 0,
   "flash_seen_ids": [
-    "8202345",
-    "8202341",
-    "8202309",
-    "8202308",
-    "8202294",
-    "8202216",
-    "8202217",
-    "8202219",
-    "8202215",
-    "8202170",
-    "8202160",
-    "8202125",
-    "8202118",
-    "8202107",
-    "8202081",
-    "8202015",
-    "8201980",
-    "8201945",
-    "8201892",
-    "8201922",
-    "8201882",
-    "8201849",
     "8201853",
     "8201818",
     "8201809",
@@ -1000,36 +978,31 @@
     "8218521",
     "8218509",
     "8218508",
-    "8218503"
+    "8218503",
+    "8219917",
+    "8219950",
+    "8220014",
+    "8220099",
+    "8220128",
+    "8220157",
+    "8220222",
+    "8220244",
+    "8220265",
+    "8220294",
+    "8220389",
+    "8220351",
+    "8220414",
+    "8220415",
+    "8220413",
+    "8220456",
+    "8220468",
+    "8220467",
+    "8220504",
+    "8220543",
+    "8220544",
+    "8220568"
   ],
   "news_seen_links": [
-    "https://www.zhitongcaijing.com/content/detail/1536231.html",
-    "https://www.zhitongcaijing.com/content/detail/1536229.html",
-    "https://www.zhitongcaijing.com/content/detail/1536228.html",
-    "https://www.zhitongcaijing.com/content/detail/1536227.html",
-    "https://www.zhitongcaijing.com/content/detail/1536226.html",
-    "https://www.zhitongcaijing.com/content/detail/1536225.html",
-    "https://www.zhitongcaijing.com/content/detail/1536224.html",
-    "https://www.zhitongcaijing.com/content/detail/1536221.html",
-    "https://www.zhitongcaijing.com/content/detail/1536222.html",
-    "https://www.zhitongcaijing.com/content/detail/1536220.html",
-    "https://www.zhitongcaijing.com/content/detail/1536219.html",
-    "https://www.zhitongcaijing.com/content/detail/1536215.html",
-    "https://www.zhitongcaijing.com/content/detail/1536213.html",
-    "https://www.zhitongcaijing.com/content/detail/1536210.html",
-    "https://www.zhitongcaijing.com/content/detail/1536212.html",
-    "https://www.zhitongcaijing.com/content/detail/1536214.html",
-    "https://www.zhitongcaijing.com/content/detail/1536209.html",
-    "https://www.zhitongcaijing.com/content/detail/1536556.html",
-    "https://www.zhitongcaijing.com/content/detail/1536552.html",
-    "https://www.zhitongcaijing.com/content/detail/1536551.html",
-    "https://www.zhitongcaijing.com/content/detail/1536546.html",
-    "https://www.zhitongcaijing.com/content/detail/1536545.html",
-    "https://www.zhitongcaijing.com/content/detail/1536544.html",
-    "https://www.zhitongcaijing.com/content/detail/1536543.html",
-    "https://www.zhitongcaijing.com/content/detail/1536542.html",
-    "https://www.zhitongcaijing.com/content/detail/1536540.html",
-    "https://www.zhitongcaijing.com/content/detail/1536541.html",
     "https://www.zhitongcaijing.com/content/detail/1536534.html",
     "https://www.zhitongcaijing.com/content/detail/1536532.html",
     "https://www.zhitongcaijing.com/content/detail/1536530.html",
@@ -2002,129 +1975,36 @@
     "https://www.zhitongcaijing.com/content/detail/1538295.html",
     "https://www.zhitongcaijing.com/content/detail/1538252.html",
     "https://www.zhitongcaijing.com/content/detail/1538247.html",
-    "https://www.zhitongcaijing.com/content/detail/1538385.html"
+    "https://www.zhitongcaijing.com/content/detail/1538385.html",
+    "https://www.zhitongcaijing.com/content/detail/1538390.html",
+    "https://www.zhitongcaijing.com/content/detail/1538397.html",
+    "https://www.zhitongcaijing.com/content/detail/1538405.html",
+    "https://www.zhitongcaijing.com/content/detail/1538414.html",
+    "https://www.zhitongcaijing.com/content/detail/1538403.html",
+    "https://www.zhitongcaijing.com/content/detail/1538419.html",
+    "https://www.zhitongcaijing.com/content/detail/1538417.html",
+    "https://www.zhitongcaijing.com/content/detail/1538425.html",
+    "https://www.zhitongcaijing.com/content/detail/1538443.html",
+    "https://www.zhitongcaijing.com/content/detail/1538442.html",
+    "https://www.zhitongcaijing.com/content/detail/1538445.html",
+    "https://www.zhitongcaijing.com/content/detail/1538456.html",
+    "https://www.zhitongcaijing.com/content/detail/1538454.html",
+    "https://www.zhitongcaijing.com/content/detail/1538451.html",
+    "https://www.zhitongcaijing.com/content/detail/1538462.html",
+    "https://www.zhitongcaijing.com/content/detail/1538461.html",
+    "https://www.zhitongcaijing.com/content/detail/1538466.html",
+    "https://www.zhitongcaijing.com/content/detail/1538464.html",
+    "https://www.zhitongcaijing.com/content/detail/1538465.html",
+    "https://www.zhitongcaijing.com/content/detail/1538467.html",
+    "https://www.zhitongcaijing.com/content/detail/1538476.html",
+    "https://www.zhitongcaijing.com/content/detail/1538474.html",
+    "https://www.zhitongcaijing.com/content/detail/1538479.html",
+    "https://www.zhitongcaijing.com/content/detail/1538485.html",
+    "https://www.zhitongcaijing.com/content/detail/1538486.html",
+    "https://www.zhitongcaijing.com/content/detail/1538482.html",
+    "https://www.zhitongcaijing.com/content/detail/1538487.html"
   ],
   "analyzed_records": [
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1532682.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 08:54"
-    },
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1532676.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 08:54"
-    },
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1532655.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 08:54"
-    },
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1532644.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 08:54"
-    },
-    {
-      "key": "8172540",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 08:54"
-    },
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1532702.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 09:28"
-    },
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1532701.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 09:28"
-    },
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1532704.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 09:33"
-    },
-    {
-      "key": "8172774",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 09:38"
-    },
-    {
-      "key": "8172762",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 09:38"
-    },
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1532708.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 09:46"
-    },
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1532707.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 09:46"
-    },
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1532712.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 09:52"
-    },
-    {
-      "key": "8172846",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 09:52"
-    },
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1532721.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 10:00"
-    },
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1532732.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 10:20"
-    },
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1532731.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 10:20"
-    },
-    {
-      "key": "8172969",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 10:20"
-    },
-    {
-      "key": "8172963",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-03 10:20"
-    },
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1533195.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-04 01:02"
-    },
     {
       "key": "https://www.zhitongcaijing.com/content/detail/1533169.html",
       "stock": "",
@@ -8004,10 +7884,130 @@
       "stock": "",
       "event": "AI_PROCESSED",
       "timestamp": "2026-12-16 00:16"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1538397.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 06:44"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1538405.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 07:19"
+    },
+    {
+      "key": "8220014",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 07:26"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1538403.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 08:03"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1538419.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 08:11"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1538443.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 08:35"
+    },
+    {
+      "key": "8220222",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 08:35"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1538445.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 08:41"
+    },
+    {
+      "key": "8220265",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 08:58"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1538456.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 09:06"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1538454.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 09:06"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1538451.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 09:06"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1538462.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 09:33"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1538461.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 09:33"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1538464.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 09:48"
+    },
+    {
+      "key": "8220414",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 09:48"
+    },
+    {
+      "key": "8220415",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 09:48"
+    },
+    {
+      "key": "8220413",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 09:48"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1538465.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 09:52"
+    },
+    {
+      "key": "8220544",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-16 10:17"
     }
   ],
   "source_cutoffs": {
-    "智通焦點": 1797357420,
-    "智通7x24": 1797357420
+    "智通焦點": 1797387905,
+    "智通7x24": 1797387905
   }
 }
