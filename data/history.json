@@ -1,7 +1,6 @@
 {
   "last_run_timestamp": 0,
   "flash_seen_ids": [
-    "8234579",
     "8235434",
     "8235429",
     "8235393",
@@ -1000,11 +999,10 @@
     "8252067",
     "8253618",
     "8253537",
-    "8253499"
+    "8253499",
+    "8254582"
   ],
   "news_seen_links": [
-    "https://www.zhitongcaijing.com/content/detail/1540825.html",
-    "https://www.zhitongcaijing.com/content/detail/1540824.html",
     "https://www.zhitongcaijing.com/content/detail/1540831.html",
     "https://www.zhitongcaijing.com/content/detail/1540830.html",
     "https://www.zhitongcaijing.com/content/detail/1540829.html",
@@ -2002,15 +2000,11 @@
     "https://www.zhitongcaijing.com/content/detail/1542736.html",
     "https://www.zhitongcaijing.com/content/detail/1542835.html",
     "https://www.zhitongcaijing.com/content/detail/1542831.html",
-    "https://www.zhitongcaijing.com/content/detail/1542829.html"
+    "https://www.zhitongcaijing.com/content/detail/1542829.html",
+    "https://www.zhitongcaijing.com/content/detail/1542950.html",
+    "https://www.zhitongcaijing.com/content/detail/1542927.html"
   ],
   "analyzed_records": [
-    {
-      "key": "https://www.zhitongcaijing.com/content/detail/1537325.html",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-14 17:52"
-    },
     {
       "key": "8212322",
       "stock": "",
@@ -8004,10 +7998,16 @@
       "stock": "",
       "event": "AI_PROCESSED",
       "timestamp": "2026-12-26 04:23"
+    },
+    {
+      "key": "8254582",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2026-12-27 03:19"
     }
   ],
   "source_cutoffs": {
-    "智通焦點": 1798233564,
-    "智通7x24": 1798233564
+    "智通焦點": 1798315765,
+    "智通7x24": 1798315765
   }
 }
