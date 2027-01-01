@@ -1,7 +1,6 @@
 {
   "last_run_timestamp": 0,
   "flash_seen_ids": [
-    "8258835",
     "8258810",
     "8258807",
     "8258803",
@@ -1000,12 +999,10 @@
     "8270337",
     "8270342",
     "8270444",
-    "8270335"
+    "8270335",
+    "8272084"
   ],
   "news_seen_links": [
-    "https://www.zhitongcaijing.com/content/detail/1543912.html",
-    "https://www.zhitongcaijing.com/content/detail/1543918.html",
-    "https://www.zhitongcaijing.com/content/detail/1543919.html",
     "https://www.zhitongcaijing.com/content/detail/1543924.html",
     "https://www.zhitongcaijing.com/content/detail/1543930.html",
     "https://www.zhitongcaijing.com/content/detail/1543928.html",
@@ -2002,21 +1999,12 @@
     "https://www.zhitongcaijing.com/content/detail/1545741.html",
     "https://www.zhitongcaijing.com/content/detail/1545743.html",
     "https://www.zhitongcaijing.com/content/detail/1545744.html",
-    "https://www.zhitongcaijing.com/content/detail/1545745.html"
+    "https://www.zhitongcaijing.com/content/detail/1545745.html",
+    "https://www.zhitongcaijing.com/content/detail/1545771.html",
+    "https://www.zhitongcaijing.com/content/detail/1545770.html",
+    "https://www.zhitongcaijing.com/content/detail/1545764.html"
   ],
   "analyzed_records": [
-    {
-      "key": "8235399",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-21 03:01"
-    },
-    {
-      "key": "8235383",
-      "stock": "",
-      "event": "AI_PROCESSED",
-      "timestamp": "2026-12-21 03:01"
-    },
     {
       "key": "8235371",
       "stock": "",
@@ -8004,10 +7992,22 @@
       "stock": "",
       "event": "AI_PROCESSED",
       "timestamp": "2027-01-01 08:41"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1545771.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2027-01-01 18:07"
+    },
+    {
+      "key": "https://www.zhitongcaijing.com/content/detail/1545764.html",
+      "stock": "",
+      "event": "AI_PROCESSED",
+      "timestamp": "2027-01-01 18:07"
     }
   ],
   "source_cutoffs": {
-    "智通焦點": 1798770599,
-    "智通7x24": 1798770599
+    "智通焦點": 1798800981,
+    "智通7x24": 1798800981
   }
 }
